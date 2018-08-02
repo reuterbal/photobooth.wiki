@@ -2,7 +2,7 @@
 
 Some examples for how this application was used are listed here.
 
-Have you built your own photobooth? Please [tell us about](https://github.com/reuterbal/photobooth/issues/new?template=success-story.md) and we will add it to the list!
+Have you built your own photobooth? Please [tell us about it](https://github.com/reuterbal/photobooth/issues/new?template=success-story.md) and we will add it to the list!
 
 | Picture | Built by | Date | Hardware | Camera | GPIO | Printer | Details |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------:
