@@ -1,5 +1,3 @@
-# Success stories
-
 Some examples for how this application was used are listed here.
 
 Have you built your own photobooth? Please [tell us about it](https://github.com/reuterbal/photobooth/issues/new?template=success-story.md) and we will add it to the list!
