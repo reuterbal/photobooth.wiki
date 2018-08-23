@@ -18,3 +18,9 @@ If you installed the photobooth in folder `/home/pi/photobooth`, simply add the 
 This will automatically run the application when booting the system. 
 
 You can combine this with the direct startup explained above by adding `--run` in `autostart.sh`.
+
+## Add logo/text to final image
+
+If you want to add a logo/text to the final image (e.g., names and wedding date) simply create a background image with the relevant data. This gives you all the freedom in selecting different fonts, adding pictures etc.
+
+Additionally, you can omit the last picture (e.g., when using a 2x2 layout, this will create a final picture consisting of 3 shots with the bottom right corner empty) to have plenty of space to add names and dates large enough to read.
