@@ -33,7 +33,7 @@ If you encounter any issues we might ask you to try out a fixed version of the c
 
 **1. Switch local branch to `development`**
 
-The first option is to switch to the `development` branch in your existing working copy. This is the fastest if you have not applied any changes to the code.
+The first option is to switch to the `development` branch in your existing working copy. This is the fastest if you have not applied any changes to the code as it allows you to keep all other installed dependencies.
 Open a terminal and change directory to your local copy of the code. Then run the following command
 ```bash
 git checkout --track origin/development
@@ -46,4 +46,4 @@ This is probably the easiest solution. Simply clone a new copy of the code with 
 ```bash
 git clone -b development https://github.com/reuterbal/photobooth photobooth_development
 ```
-You will now have a clean copy of the code in the new directory `photobooth_development`.
+You will now have a clean copy of the code in the new directory `photobooth_development`. You will now have to create a new virtual environment and reinstall all dependencies!
