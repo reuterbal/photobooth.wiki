@@ -4,6 +4,7 @@ Have you built your own photobooth? Please [tell us about it](https://github.com
 
 | Picture | Built by | Date | Hardware | Camera | GPIO | Printer | Details |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------:
+|![Photobooth by thyristor59](https://user-images.githubusercontent.com/42303881/49091371-ff123b80-f25f-11e8-8247-47c692ea12cb.jpg) | [thyristor59](https://github.com/thyristor59) | November 2018 | Raspberry Pi 3B+ | Nikon D5000 | Not used | Canon CP1300 | [#71](https://github.com/reuterbal/photobooth/issues/71) |
 |![Photobooth by wikijm](https://user-images.githubusercontent.com/10724809/41441599-9c090c0c-7033-11e8-96fc-bbc789c55390.jpg) | [wikijm](https://github.com/wikijm) | June 2018 | Raspberry Pi 2B | Canon EOS 550D (gPhoto2) | 2 Buttons | --- | [#11](https://github.com/reuterbal/photobooth/issues/11) |
 | coming soon | [reuterbal](https://github.com/reuterbal) | July 2015 | Raspberry Pi 1B | Canon EOS 500D (gPhoto2) | Trigger- and exit button, Trigger LED | --- | t.b.d |
 | coming soon | [reuterbal](https://github.com/reuterbal) | August 2018 | Raspberry Pi 3B | Canon EOS 500D (gPhoto2) | Trigger- and exit button, Trigger LED, RGB strip | Canon Selphy CP1300 | t.b.d |
