@@ -15,7 +15,7 @@ If you installed the photobooth in folder `/home/pi/photobooth`, simply add the 
 ```bash
 @/home/pi/photobooth/autostart.sh
 ```
-This will automatically run the application when booting the system. 
+This will automatically run the application when booting the system. If the folder `/home/pi/.config/lxsession/LXDE-pi/` is missing, please use `/etc/xdg/lxsession/LXDE-pi/' instead.
 
 You can combine this with the direct startup explained above by adding `--run` in `autostart.sh`.
 
