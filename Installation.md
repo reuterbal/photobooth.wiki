@@ -2,3 +2,4 @@
 * [[Installation on Raspberry Pi]]
 * [[Installation on other hardware]]
 * [[Printer configuration]]
+* [[Hardware specific instructions]]
