@@ -28,31 +28,24 @@ sudo usermod -a -G lpadmin $(whoami)
 
 Unfortunately, the Gutenprint drivers feature a rather bad printing quality and I found to obtain better results using the driverless WiFi configuration (see below).
 
-## Printer installation (driverless WiFi printer)
+## Printer installation (Canon SELPHY CP1300 via WiFi)
 Some information on driverless printing: https://wiki.debian.org/DriverlessPrinting
 
-* Either create a hotspot on the Raspberry Pi (e.g., using [raspap](https://raspap.com)) or connect your Raspberry Pi to an existing WiFi network
-* Connect your printer to the WiFi network (either the hotspot or the same WiFi as the Raspberry Pi)
-* Verify that the printer is detected by one of the following methods:
+The instructions below are specific to the Canon SELPHY CP1300.
+
+* Create a hotspot on the Raspberry Pi (e.g., using [raspap](https://raspap.com))
+* Create `/etc/dnsmasq.d/photoprinter` with the content:
 ```
-$ driverless
-ipp://CP130012cc11.local:631/ipp/print
-$ ippfind
-ipp://CP130012cc11.local:631/ipp/print
-$ lpinfo -v
-network ipp://CP130012cc11.local:631/ipp/print
+dhcp-host=00:bb:cc:11:22:33,192.168.50.50
 ```
-* `driverless` is supposed to create the PPD file itself, however, that did not work in my case (but it did for my regular Samsung Laser Printer):
-```
-$ driverless ipp://CP130012cc11.local:631/ipp/print
-ERROR: Unable to create PPD file: No IPP attributes.
-```
+* Connect your printer to the created WiFi network
 * Open http://localhost:631 on the Raspberry Pi.
 * Select 'Add Printer' in the Tab 'Administration'
 * When asked, enter credentials for user `pi`
-* Select the Network printer with `(driverless)` in its name
-* When asked for the model, select the appropriate entry  with `driverless` in the name
-* If `driverless` did not succeed in creating the PPD and you have a Canon SELPHY CP1300, you are lucky: (Someone else)[https://www.voss.earth/2018/08/31/kurztipp-canon-selphy-wlan-drucker-cp910-oder-cp1300-unter-linux-cups-verwenden/] had the same issue before and was smart enough to generate the PPD on macOS and provide it online. It is included in the repository under `supplementals`. When asked for the model, provide this PPD file instead.
+* Specify the address `ipp://192.168.50.50/ipp/print` for the printer
+* `driverless` is supposed to create the PPD file itself, however, that did not work in my case (but it did for my regular Samsung Laser Printer). Luckily, (someone else)[https://www.voss.earth/2018/08/31/kurztipp-canon-selphy-wlan-drucker-cp910-oder-cp1300-unter-linux-cups-verwenden/] had the same issue before and was smart enough to generate the PPD on macOS and provide it online. It is included in the repository under `supplementals`. When asked for the model, provide this PPD file instead.
+* Click "Add Printer". This concludes the installation.
+* In the following dialogue, you can modify the default settings.
 
 #### Select default printer
 For either installation method, it is important that you set the printer as the default printer. 
