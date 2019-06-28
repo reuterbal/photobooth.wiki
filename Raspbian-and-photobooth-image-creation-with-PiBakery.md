@@ -21,3 +21,5 @@ Please refer to those pages to:
 
 Here the recipe you can find for now:
 * [raspbian+photobooth+raspap](https://github.com/reuterbal/photobooth/blob/master/supplementals/pibakery/raspbian%2Bphotobooth%2Braspap.xml)
+
+For security purpose, it is strongly recommended to modify the block "Set user password to" in order to change the default password.
