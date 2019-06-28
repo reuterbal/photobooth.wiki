@@ -12,7 +12,7 @@ It will be used in particular to:
 
 
 Below is an animation showing how to import the'recipe' to run, and write the personalized Raspbian image on the memory card:
-![](https://github.com/reuterbal/photobooth/blob/master/supplementals/PiBakery-CreateImage.gif)
+![](https://github.com/reuterbal/photobooth/blob/master/supplementals/pibakery/PiBakery-CreateImage.gif)
 
 Please refer to those pages to:
 * Get more information about the software: https://www.pibakery.org/download.html
