@@ -1,5 +1,6 @@
 * [[Requirements]]
 * [[Installation on Raspberry Pi]]
+* [[Raspbian and photobooth image creation with PiBakery]]
 * [[Installation on other hardware]]
 * [[Printer configuration]]
 * [[Hardware specific instructions]]
